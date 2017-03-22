@@ -1,11 +1,11 @@
-# API Connect – The API Gateway Solution to connect your enterprise assets with the outside world - be it people, applications or things
+# API Connect – The API Gateway to connect your enterprise assets with the outside world - be it people, applications or things
 
-API Connect is developed by the Center of Excellence (CoE) at Torry Harris Business Solutions. API Connect – The API Gateway Solution, is meant to address two models:
+API Connect is developed by the Center of Excellence (CoE) at Torry Harris Business Solutions. API Connect – The API Gateway, is meant to address two models:
 
 1.	To empower your customers/partners to go digital, by offering our Gateway as a part of your solution portfolio (Embedded in your solution offering)
 2.	To use the Gateway to connect your enterprise assets with the outside world - be it people, applications or things (Enable “Thing Talk” for your enterprise!)
 
-This industrial strength Gateway solution has been recognized as a “Challenger” in the Gartner Magic Quadrant for Application Services Governance (API-o-Blocks product suite).
+This industrial strength API Gateway has been recognized as a “Challenger” in the Gartner Magic Quadrant for Application Services Governance (API-o-Blocks product suite).
 
 ## Some key features:
 
@@ -30,7 +30,7 @@ This industrial strength Gateway solution has been recognized as a “Challenger
 3.	Workflows
 4.	Key Management
 5.	Integrated Discussion Forum
-6.	Analytics
+6.	API Analytics
 
 **Gateway Features:**
 
